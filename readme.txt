@@ -1,1 +1,0 @@
-This Jupyter notebook was created as part of my submission for the Investment Society Global Macro department
